@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden Roastworks, a demo coffee roaster</title>
+<meta name="description" content="A design demo for a fictional specialty coffee roaster. Roasted on Tuesday, posted on Wednesday.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="demo-note">A demo site for a fictional roaster. Nothing here is for sale.</p>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="wordmark" href="#main">Halden Roastworks</a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="#week">Delivery</a></li>
+        <li><a href="#roasting">How it is roasted</a></li>
+        <li><a href="#coffees">The coffees</a></li>
+      </ul>
+    </nav>
+    <a class="btn nav__action" href="#coffees">Buy a bag</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero: Ledge, leads with the making -->
+  <section class="hero air" aria-labelledby="hero-head">
+    <canvas class="air__field" aria-hidden="true"></canvas>
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="hero-head">Roasted on Tuesday, posted on Wednesday.</h1>
+        <p class="lead">Four coffees from one small drum roaster, sent the day after roasting.</p>
+        <div class="hero__actions">
+          <a class="btn" href="#coffees">Choose a coffee</a>
+          <a class="link" href="#roasting">How it is roasted</a>
+        </div>
+      </div>
+      <figure class="print hero__print">
+        <div class="print__mat stock">
+          <div class="photo photo--hero" data-slot="hero" data-alt="Roasted beans tumbling from a drum roaster into the cooling tray">
+            <img src="img/roaster.webp" width="1100" height="619" alt="Roasted beans tumbling from a drum roaster into the cooling tray" fetchpriority="high">
+          </div>
+        </div>
+        <figcaption class="edition"><span class="edition__blank" aria-hidden="true"></span>Tuesday’s roast, dropped into the cooling tray</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Delivery and care as plain facts: the week of a bag -->
+  <section class="section" id="week" aria-labelledby="week-head">
+    <div class="container week">
+      <div class="week__head">
+        <h2 id="week-head">The week of a bag</h2>
+        <p>Order by Monday noon and your coffee is roasted the next morning.</p>
+      </div>
+      <ol class="ruled timetable">
+        <li data-days="1"><span class="timetable__day">Monday</span><span>Orders close at noon</span></li>
+        <li data-days="2"><span class="timetable__day">Tuesday</span><span>Roasted on the drum, one coffee at a time</span></li>
+        <li data-days="3"><span class="timetable__day">Wednesday</span><span>Tasted, bagged and posted</span></li>
+        <li data-days="4 5"><span class="timetable__day">Thursday to Friday</span><span>At your door, the roast date on the bag</span></li>
+        <li class="is-closed" data-days="6 0"><span class="timetable__day">Weekend</span><span>The roaster is cold</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- How it is made: a pinned run -->
+  <section class="section section--paper" id="roasting" aria-labelledby="roast-head">
+    <div class="container pinned">
+      <div class="pinned__visual">
+        <figure class="pinned__frame" data-slot="green" data-alt="Green coffee spilling from a jute sack onto an oak table" data-stage="1">
+          <img src="img/green.webp" width="1100" height="619" style="object-position: 52% 55%" alt="Green coffee spilling from a jute sack onto an oak table">
+        </figure>
+        <p class="caption" data-caption>Green coffee, before the drum</p>
+      </div>
+      <div class="pinned__panels">
+        <h2 id="roast-head">How it is roasted</h2>
+        <article class="panel" data-panel="1">
+          <h3>Green</h3>
+          <p>Green coffee is bought in lots small enough to finish within a season.</p>
+        </article>
+        <article class="panel" data-panel="2">
+          <h3>The drum</h3>
+          <p>Each coffee has its own roast, written down and repeated by hand.</p>
+        </article>
+        <article class="panel" data-panel="3">
+          <h3>The table</h3>
+          <p>Every batch is tasted the next morning. If it is not right, it does not go in a bag.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature: the coffees as tasting strips on a rail -->
+  <section class="section" id="coffees" aria-labelledby="coffees-head">
+    <div class="container">
+      <div class="coffees__head">
+        <h2 id="coffees-head">Four coffees, one roaster</h2>
+        <p>Pick a strip to read the coffee. Sample coffees and prices, for the demo.</p>
+      </div>
+      <div class="coffees">
+        <fieldset class="rail-strips">
+          <legend class="visually-hidden">Choose a coffee</legend>
+          <span class="rail-strips__bar" aria-hidden="true"></span>
+          <input type="radio" name="coffee" id="c1" value="1" checked>
+          <label for="c1" class="strip" style="--stain: var(--stain-1)"><span class="strip__no">No. 1</span><span class="strip__name">Sidama</span></label>
+          <input type="radio" name="coffee" id="c2" value="2">
+          <label for="c2" class="strip" style="--stain: var(--stain-3)"><span class="strip__no">No. 2</span><span class="strip__name">Huila</span></label>
+          <input type="radio" name="coffee" id="c3" value="3">
+          <label for="c3" class="strip" style="--stain: var(--stain-2)"><span class="strip__no">No. 3</span><span class="strip__name">Cerrado</span></label>
+          <input type="radio" name="coffee" id="c4" value="4">
+          <label for="c4" class="strip" style="--stain: var(--stain-4)"><span class="strip__no">No. 4</span><span class="strip__name">Decaf</span></label>
+        </fieldset>
+
+        <article class="card stock" aria-live="polite">
+          <div class="card__top">
+            <p class="card__no" data-f="no">No. 1</p>
+            <h3 class="card__name" data-f="name">Sidama, Ethiopia</h3>
+            <p class="card__meta" data-f="meta">Natural process, light roast</p>
+          </div>
+          <p class="card__notes" data-f="notes">Blueberry, jasmine and black tea.</p>
+          <fieldset class="seg">
+            <legend>Bag</legend>
+            <input type="radio" name="size" id="s1" value="250" checked><label for="s1">250 g</label>
+            <input type="radio" name="size" id="s2" value="1000"><label for="s2">1 kg</label>
+          </fieldset>
+          <div class="card__buy">
+            <p class="card__price"><span data-f="price">$19</span></p>
+            <button class="btn" type="button" data-add>Add to bag</button>
+          </div>
+          <p class="card__help" data-help aria-live="polite"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- The thing in use, close and large -->
+  <section class="section section--paper" id="brew" aria-labelledby="brew-head">
+    <div class="container brew">
+      <figure class="brew__photo" data-slot="brew" data-alt="Water poured in a slow spiral over coffee in a ceramic dripper">
+        <img src="img/brew.webp" width="1100" height="619" style="object-position: 52% 50%" alt="Water poured in a slow spiral over coffee in a ceramic dripper" loading="lazy">
+      </figure>
+      <div class="brew__text">
+        <h2 id="brew-head">Brew it within a month of the roast date.</h2>
+        <p>Our starting point for a single cup, by hand.</p>
+        <dl class="ruled recipe">
+          <div><dt>Coffee</dt><dd>15 g, ground like coarse salt</dd></div>
+          <div><dt>Water</dt><dd>250 g, just off the boil</dd></div>
+          <div><dt>Bloom</dt><dd>40 g, then wait 30 seconds</dd></div>
+          <div><dt>Pour</dt><dd>The rest in slow circles, done by three minutes</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Close: delivery and the guarantee as plain facts -->
+  <section class="section close" aria-labelledby="close-head">
+    <div class="container close__grid">
+      <h2 id="close-head">If a bag is not to your taste, we send another.</h2>
+      <ul class="ruled terms">
+        <li><h3>Within 30 days</h3><p>Tell us it is not for you and we roast a different coffee.</p></li>
+        <li><h3>Delivery</h3><p>Free on orders over $40, posted every Wednesday.</p></li>
+        <li><h3>The bag</h3><p>Paper and plant film, made to go in a compost bin.</p></li>
+      </ul>
+      <p class="close__action"><a class="btn" href="#coffees">Choose a coffee</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="footer__mark">Halden Roastworks</p>
+    <p class="colophon">A fictional roaster made up for a design demo: the coffees, prices and terms are samples. Photographs generated with ElevenLabs. Set in Sentient and Hanken Grotesk.</p>
+  </div>
+</footer>
+
+<aside class="buybar" aria-label="Your choice">
+  <div class="container buybar__inner">
+    <p class="buybar__choice"><span data-b="name">No. 1 Sidama</span>, <span data-b="size">250 g</span></p>
+    <p class="buybar__price" data-b="price">$19</p>
+    <button class="btn" type="button" data-add>Add to bag</button>
+  </div>
+</aside>
+
+<script src="app.js" defer></script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
